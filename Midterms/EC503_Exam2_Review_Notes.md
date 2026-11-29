@@ -106,7 +106,7 @@ W_{PCA}=V_{PCA}=U_k=[\mathbf{u}_1\ \cdots\ \mathbf{u}_k],\qquad \mathbf{a}_{PCA}
 2. Compute the covariance $\hat{S}_x$.
 3. Eigen-decompose $\hat{S}_x$, sort the eigenvalues from largest to smallest, and set $W_{PCA}=[\mathbf{u}_1\cdots\mathbf{u}_k]$.
 4. **Encode** any $\mathbf{x}$, training or test: $\hat{\mathbf{y}}=W_{PCA}^\top(\mathbf{x}-\hat{\boldsymbol{\mu}}_x)$. Test data always uses the **training** mean.
-5. **Decode:** $\hat{\mathbf{x}}=\hat{\boldsymbol{\mu}}_x+W_{PCA}\hat{\mathbf{y}}=\hat{\boldsymbol{\mu}}_x+\sum_{i=1}^{k}\hat{y}_i\mathbf{u}_i$.
+5. **Decode:** $\hat{\mathbf{x}}=\hat{\boldsymbol{\mu}}\_x+W\_{PCA}\hat{\mathbf{y}}=\hat{\boldsymbol{\mu}}\_x+\sum\_{i=1}^{k}\hat{y}\_i\mathbf{u}\_i$.
 
 ### 1.4 Facts that come up in problems
 
