@@ -154,7 +154,7 @@ W_{PCA}=V_{PCA}=U_k=[\mathbf{u}_1\ \cdots\ \mathbf{u}_k],\qquad \mathbf{a}_{PCA}
 1. For fixed $(\mathbf{b},W,V)$, the best $\mathbf{a}$ makes the residuals zero-mean. After substituting it, the cost becomes $\frac{1}{n}\sum_j\lVert\tilde{\mathbf{x}}_j-VW^\top\tilde{\mathbf{x}}_j\rVert^2$, which does not depend on $\mathbf{b}$.
 2. Take the columns of $V$ to be orthonormal. By the orthogonality principle the best code is $V^\top\tilde{\mathbf{x}}$, so $W^{\star}=V$.
 3. The cost becomes $\text{const}-\mathrm{tr}(V^\top\hat{S}_xV)$, so we maximize $\mathrm{tr}(V^\top\hat{S}_xV)=\sum_i\lambda_i\lVert V^\top\mathbf{u}_i\rVert^2$.
-4. Each $\alpha_i=\lVert V^\top\mathbf{u}_i\rVert^2$ lies in $[0,1]$ and $\sum_i\alpha_i=k$. This is a fractional knapsack problem, so the maximum is $\sum_{i\le k}\lambda_i$, reached at $V=U_k$.
+4. Each $\alpha_i=\lVert V^\top\mathbf u_i\rVert^2$ lies in $[0,1]$ and $\sum_i\alpha_i=k$. This is a fractional knapsack problem, so the maximum is $\sum_{i\le k}\lambda_i$, reached at $V=U_k$.
 
 ### 1.8 Worked patterns from HW5.1
 
