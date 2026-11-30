@@ -331,9 +331,13 @@ p(\ell\mid\mathbf{x},\boldsymbol{\Theta})=\mathrm{softmax}_\ell(\boldsymbol{\eta
 
 Assuming i.i.d. examples, maximize $\prod_j p(y_j\mid\mathbf{x}_j,\boldsymbol{\Theta})$, which is the same as minimizing the NLL (also called log loss or cross-entropy):
 
-```math
-\mathrm{NLL}(\boldsymbol{\Theta})=-\sum_{j=1}^{n}\ln p(y_j\mid\mathbf{x}_j,\boldsymbol{\Theta})=\sum_{j=1}^{n}\left[\ln\left(\sum_{\ell=1}^{m}e^{\boldsymbol{\theta}_\ell^\top\mathbf{x}_j^{\text{ext}}}\right)-\sum_{\ell=1}^{m}\mathbf{1}(\ell=y_j)\,\boldsymbol{\theta}_\ell^\top\mathbf{x}_j^{\text{ext}}\right]
-```
+$$
+\begin{aligned}
+\mathrm{NLL}(\boldsymbol{\Theta})
+&= -\sum_{j=1}^{n} \ln p\left(y_j \mid \mathbf{x}_j, \boldsymbol{\Theta}\right) \\
+&= \sum_{j=1}^{n} \left[\, \ln\left( \sum_{\ell=1}^{m} \exp\left( \boldsymbol{\theta}_\ell^\top \mathbf{x}_j^{\mathrm{ext}} \right) \right) - \sum_{\ell=1}^{m} \mathbf{1}\lbrace\ell = y_j\rbrace\, \boldsymbol{\theta}_\ell^\top \mathbf{x}_j^{\mathrm{ext}} \,\right]
+\end{aligned}
+$$
 
 - **Gradient** ("predicted probability minus truth, times the input"):
 
